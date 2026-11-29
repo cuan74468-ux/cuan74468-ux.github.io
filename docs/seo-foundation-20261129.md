@@ -1,0 +1,3 @@
+# SEO local and national foundation
+
+Root site handles brand, local technology services and portfolio. Pustaka Digital handles free educational materials. Root sitemap index references portfolio and the existing library sitemap. Keep administrative noindex in place; no robots rule blocks Google from reading it. No invented address, rating, price, or Google Business Profile. Ngulik Digital member production not changed or added to sitemap until separate readiness verification. SEO data must match visible content; do not create location doorway pages. No promise of rankings. Search Console property verification and actual performance baseline still require access. Static editorial resource section is separate from dynamic CMS; no backend or database change.
