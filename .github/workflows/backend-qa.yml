@@ -8,6 +8,8 @@ on:
       - 'tests/**'
       - 'js/**'
       - 'index.html'
+      - 'robots.txt'
+      - 'sitemap*.xml'
       - 'assets/bakso-len/**'
       - '.github/workflows/backend-qa.yml'
   pull_request:
@@ -37,3 +39,6 @@ jobs:
 
       - name: Verify synced portfolio assets
         run: node --test tests/portfolio-media.test.cjs
+
+      - name: Verify search discovery and index safety
+        run: node --test tests/seo-foundation.test.cjs
